@@ -1,0 +1,47 @@
+DOSSIER DES PREUVES DE PROJETS
+==============================
+
+Ce dossier sert à stocker les fichiers que vous voulez relier à vos
+projets (captures d'écran, exports de topologie, schémas, mini-rapport).
+
+------------------------------------------------------------------
+3 façons de relier vos projets enregistrés sur le Drive
+------------------------------------------------------------------
+
+1) LIEN GOOGLE DRIVE (le plus rapide, vos fichiers sont déjà dessus)
+   - Sur Google Drive : clic droit sur le fichier OU le dossier
+     -> "Partager" -> "Tous les utilisateurs disposant du lien"
+     -> rôle "Lecteur" -> "Copier le lien".
+   - Dans projects.html, remplacez  href="#"  par ce lien.
+     Exemple :
+        <a class="proj-link" href="https://drive.google.com/..." target="_blank" rel="noopener">
+     - Puis supprimez le petit badge orange juste après :
+        <span class="editable" data-i18n="link_todo">lien à ajouter</span>
+
+2) GITHUB (le plus pro, idéal pour les configs Cisco et le code Arduino)
+   - Créez un dépôt (ex : "sae-reseaux"), déposez-y vos fichiers de
+     configuration (.txt), exports .unl / .gns3 et un petit README.
+   - Mettez l'URL du dépôt dans href="..." comme ci-dessus.
+
+3) FICHIER LOCAL (voyage avec le site, bien pour une capture d'écran)
+   - Déposez l'image ici, ex : assets/projets/sae102-topologie.png
+   - Reliez-la avec un chemin relatif :
+        href="assets/projets/sae102-topologie.png"
+
+------------------------------------------------------------------
+Astuce (notée dans la grille d'évaluation : "preuves variées")
+------------------------------------------------------------------
+Une capture de topologie affichée DIRECTEMENT dans la carte du projet
+vaut mieux qu'un simple lien. Pour cela, ajoutez dans <div class="pbody">
+juste avant <div class="tech-row"> :
+
+    <img class="proj-shot" src="assets/projets/sae102-topologie.png"
+         alt="Topologie EVE-NG de la succursale">
+
+(le style .proj-shot est déjà prévu dans css/style.css)
+
+Noms de fichiers suggérés :
+   sae102-topologie.png        (EVE-NG)
+   sae102-config-routeur.txt
+   saeS2-topologie.png         (GNS3)
+   webradio-interface.png      (IoT MQTT Panel)
