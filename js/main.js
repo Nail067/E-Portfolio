@@ -71,6 +71,9 @@ const i18n = {
     wr_link:"Code (GitHub)",
     sae203_t:"Gestion des absences — application Django/MySQL", sae203_meta:"SAÉ 2.03 · application web · Django 6 + MySQL", sae203_link:"Code (GitHub)",
     sae203_d:"Application web de gestion des absences étudiantes, développée en Django 6 sur une base MySQL en approche <em>database-first</em> (le schéma SQL fait foi, modèles en <code>managed = False</code>). Deux modules au CRUD complet : <code>donnees</code> (groupes, enseignants, étudiants, cours) via des vues génériques basées sur des classes, et <code>absence</code> (clé composite, import CSV) via des vues fonctions et du SQL brut.",
+    sae302_t:"Carrefour connecté — priorité aux véhicules de secours", sae302_meta:"SAÉ 3.02 · binôme · sept. → nov. 2026 · Python, PyQt6, sockets, MariaDB",
+    sae302_d:"Application client/serveur qui donne la priorité aux véhicules d'urgence à un carrefour (V2I/V2V) : IHM PyQt6, protocole JSON sur sockets TCP bruts, base MariaDB, déploiement automatisé sur 1 à 3 machines virtuelles et journalisation sans perte en cas de panne. Ma part : infrastructure, déploiement, base de données, tests de panne et documentation.",
+    sae302_link:"Fiche compétences détaillée", sae302_repo:"Code (GitHub)",
     path_eyebrow:"Parcours", path_title:"Formation & expérience", path_edu:"Formation", path_exp:"Expérience",
     edu1_t:"BUT Réseaux & Télécommunications", edu1_o:"IUT Colmar · Université de Haute-Alsace", edu1_d:"Formation en cours. Réseaux, systèmes, cybersécurité et programmation, par l'approche projet (SAÉ).",
     edu2_o:"Coding pré-MSc", edu2_d:"Formation axée sur la programmation, le travail en équipe et l'apprentissage par projet.",
@@ -141,6 +144,9 @@ const i18n = {
     wr_link:"Code (GitHub)",
     sae203_t:"Absence management — Django/MySQL web app", sae203_meta:"SAÉ 2.03 · web app · Django 6 + MySQL", sae203_link:"Code (GitHub)",
     sae203_d:"A student-absence management web app built with Django 6 on a MySQL database (database-first: the SQL schema is the source of truth, models set to <code>managed = False</code>). Two fully CRUD modules: <code>donnees</code> (groups, teachers, students, courses) using class-based generic views, and <code>absence</code> (composite key, CSV import) using function-based views and raw SQL.",
+    sae302_t:"Connected junction — priority for emergency vehicles", sae302_meta:"SAÉ 3.02 · pair project · Sep → Nov 2026 · Python, PyQt6, sockets, MariaDB",
+    sae302_d:"A client/server application giving emergency vehicles priority at a junction (V2I/V2V): PyQt6 GUI, JSON protocol over raw TCP sockets, MariaDB database, automated deployment on 1 to 3 virtual machines and loss-free logging when something fails. My part: infrastructure, deployment, database, failure testing and documentation.",
+    sae302_link:"Detailed competency sheet", sae302_repo:"Code (GitHub)",
     path_eyebrow:"Path", path_title:"Education & experience", path_edu:"Education", path_exp:"Experience",
     edu1_t:"BUT Networks & Telecommunications", edu1_o:"IUT Colmar · University of Haute-Alsace", edu1_d:"In progress. Networks, systems, cybersecurity and programming through project-based learning (SAÉ).",
     edu2_o:"Coding pre-MSc", edu2_d:"Training focused on programming, teamwork and project-based learning.",
@@ -255,7 +261,7 @@ document.getElementById('langBtn').addEventListener('click', () => {
 });
 
 /* --- 7) Onglet actif (selon le fichier ouvert) + menu mobile --- */
-const current = ((location.pathname.split('/').pop() || 'index.html').replace('.html','')) || 'index';
+const current = document.body.dataset.page || ((location.pathname.split('/').pop() || 'index.html').replace('.html','')) || 'index';
 document.querySelectorAll('.tab-btn').forEach(a =>
   a.classList.toggle('active', a.dataset.page === current));
 document.getElementById('menuBtn').addEventListener('click', () =>

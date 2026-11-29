@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Naïl-Omar Benchekchou — SAÉ 3.02 · Carrefour connecté</title>
+<meta name="description" content="Portfolio de compétences de la SAÉ 3.02 (BUT R&T) : carrefour connecté donnant la priorité aux véhicules de secours. Contexte, apprentissages critiques, réflexion et preuves vérifiables." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<!-- data-page="projects" : l'onglet « Projets » reste actif sur cette page -->
+<body data-page="projects">
+<!-- L'arrière-plan, l'en-tête et le pied de page sont injectés par js/main.js.
+     Le contenu long est écrit deux fois : .only-fr / .only-en (le bouton FR/EN choisit le bloc affiché).
+     Captures : déposer les images dans assets/projets/ avec les noms indiqués ; tant qu'un fichier manque,
+     un encadré orange « capture à ajouter » s'affiche à sa place. -->
+<main>
+  <div class="wrap">
+    <section class="page" id="sae302">
+
+      <a class="back-link" href="projects.html">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        <span class="only-fr">Tous les projets</span><span class="only-en">All projects</span>
+      </a>
+
+      <span class="eyebrow"><span class="only-fr">SAÉ 3.02 · R3.09 · Portfolio de compétences</span><span class="only-en">SAÉ 3.02 · R3.09 · Competency portfolio</span></span>
+      <h2 class="only-fr">Carrefour connecté : priorité aux véhicules de secours</h2>
+      <h2 class="only-en">Connected junction: priority for emergency vehicles</h2>
+
+      <p class="lead only-fr" style="margin-top:14px">Maquette logicielle d'un carrefour connecté : un véhicule d'urgence signale son approche (V2I), le serveur lui ouvre sa voie, puis le carrefour reprend son cycle normal. Application Python avec une interface PyQt6, des sockets TCP bruts et une base MariaDB, déployée sur plusieurs machines virtuelles.</p>
+      <p class="lead only-en" style="margin-top:14px">A software model of a connected junction: an emergency vehicle signals its approach (V2I), the server opens its lane, then the junction returns to its normal cycle. A Python application with a PyQt6 interface, raw TCP sockets and a MariaDB database, deployed across several virtual machines.</p>
+
+      <div class="sae-facts">
+        <span class="chip"><span class="only-fr">Groupe <b>A113</b></span><span class="only-en">Group <b>A113</b></span></span>
+        <span class="chip"><span class="only-fr">Binôme avec <b>Ewan Lemasson</b></span><span class="only-en">Pair project with <b>Ewan Lemasson</b></span></span>
+        <span class="chip"><span class="only-fr"><b>sept. → nov. 2026</b></span><span class="only-en"><b>Sep → Nov 2026</b></span></span>
+        <span class="chip"><span class="only-fr"><b>≈ 150 h</b> (120 h prévues)</span><span class="only-en"><b>≈ 150 h</b> (120 h planned)</span></span>
+        <span class="chip"><span class="only-fr"><b>41</b> tests automatisés</span><span class="only-en"><b>41</b> automated tests</span></span>
+      </div>
+
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          <span class="only-fr">Dépôt GitHub</span><span class="only-en">GitHub repository</span>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/Bilan_Projet.pdf" target="_blank" rel="noopener"><span class="only-fr">Bilan du projet (PDF)</span><span class="only-en">Project review (PDF)</span></a>
+        <a class="btn btn-ghost" href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/IAGraphie.pdf" target="_blank" rel="noopener"><span class="only-fr">IA-graphie (PDF)</span><span class="only-en">AI-use statement (PDF)</span></a>
+      </div>
+
+      <nav class="sae-toc" aria-label="Sommaire">
+        <a href="#role"><span class="only-fr">Mon rôle</span><span class="only-en">My role</span></a>
+        <a href="#archi">Architecture</a>
+        <a href="#c1"><span class="only-fr">C1 · Administrer</span><span class="only-en">C1 · Administer</span></a>
+        <a href="#c2"><span class="only-fr">C2 · Connecter</span><span class="only-en">C2 · Connect</span></a>
+        <a href="#c3"><span class="only-fr">C3 · Créer</span><span class="only-en">C3 · Build</span></a>
+        <a href="#bilan"><span class="only-fr">Bilan</span><span class="only-en">Review</span></a>
+      </nav>
+
+      <!-- ================= MON RÔLE ================= -->
+      <div class="sae-section" id="role">
+        <h3 class="only-fr">Mon rôle, en toute transparence</h3>
+        <h3 class="only-en">My role, stated plainly</h3>
+        <div class="card role-box">
+          <p class="only-fr" style="color:var(--text-soft)">Au départ, nous avions réparti le travail ainsi : Ewan sur la simulation et l'interface, moi sur le serveur et le réseau. En pratique, c'est Ewan qui a écrit le moteur de simulation, l'interface PyQt6 et la première version du serveur. Ma contribution porte sur ce qui entoure ce code : l'organisation du dépôt Git et l'intégration des branches, l'infrastructure de démonstration (VM Debian, MariaDB, pare-feu), le déploiement reproductible, les tests de panne et la fiabilisation, et la documentation. Une partie importante de ce travail a été réalisée avec l'assistance d'une IA générative (Claude), comme le détaille l'IA-graphie ; pour chaque preuve ci-dessous, je précise donc ce qui vient de moi.</p>
+          <p class="only-en" style="color:var(--text-soft)">We originally split the work with Ewan on the simulation and interface and me on the server and network. In practice, Ewan wrote the simulation engine, the PyQt6 interface and the first version of the server. My contribution is everything around that code: organising the Git repository and integrating branches, the demo infrastructure (Debian VMs, MariaDB, firewall), reproducible deployment, failure testing and hardening, and documentation. A large part of that work was done with the help of a generative AI (Claude), as the AI-use statement details, so for each piece of evidence below I state what is mine.</p>
+          <div class="role-cols">
+            <div class="role-col done">
+              <h4 class="only-fr">Ce que j'ai fait</h4><h4 class="only-en">What I did</h4>
+              <ul class="only-fr">
+                <li>Création et protection du dépôt (branche <code>main</code> protégée), structure initiale, revue et fusion des 9 pull requests</li>
+                <li>Préparation et dépannage des VM VirtualBox (serveur, base de données, client)</li>
+                <li>Installation et sécurisation de MariaDB : compte aux droits limités, écoute restreinte, pare-feu ufw</li>
+                <li>Installation automatisée sur 1, 2 ou 3 VM, avec des secrets générés à l'installation</li>
+                <li>Tests réels sur mon PC et mes VM, qui ont révélé quatre défauts, ensuite corrigés</li>
+                <li>README, fiche procédurale, manuel de lancement, mise en forme du bilan et IA-graphie</li>
+              </ul>
+              <ul class="only-en">
+                <li>Created and protected the repository (protected <code>main</code> branch), initial structure, reviewed and merged all 9 pull requests</li>
+                <li>Built and troubleshot the VirtualBox VMs (server, database, client)</li>
+                <li>Installed and secured MariaDB: least-privilege account, restricted listening address, ufw firewall</li>
+                <li>Automated installation on 1, 2 or 3 VMs, with secrets generated at install time</li>
+                <li>Real-world tests on my PC and VMs, which exposed four defects that were then fixed</li>
+                <li>README, step-by-step deployment sheet, launch manual, final editing of the review and the AI-use statement</li>
+              </ul>
+            </div>
+            <div class="role-col notdone">
+              <h4 class="only-fr">Ce que je n'ai pas fait</h4><h4 class="only-en">What I did not do</h4>
+              <ul class="only-fr">
+                <li>Le moteur de simulation et l'interface PyQt6 (travail d'Ewan)</li>
+                <li>Le module de signature HMAC que j'avais préparé : il n'a pas été intégré</li>
+                <li>Les piétons, plusieurs carrefours simultanés et la double vérification du signal (non réalisés par l'équipe)</li>
+              </ul>
+              <ul class="only-en">
+                <li>The simulation engine and the PyQt6 interface (Ewan's work)</li>
+                <li>The HMAC signing module I had prepared: it was never integrated</li>
+                <li>Pedestrians, several simultaneous junctions and double verification of the signal (not delivered by the team)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= ARCHITECTURE ================= -->
+      <div class="sae-section" id="archi">
+        <h3>Architecture</h3>
+        <div class="card">
+          <svg class="arch-svg" viewBox="0 0 900 175" role="img" aria-label="Poste IHM vers serveur (TCP 5050) vers base MariaDB (TCP 3306)">
+            <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="arrow" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+            <rect class="box" x="10" y="20" width="230" height="125" rx="14"/>
+            <text class="t1" x="30" y="52"><tspan class="only-fr">Poste IHM</tspan><tspan class="only-en">GUI client</tspan></text>
+            <text class="t2" x="30" y="76">PC Windows / VM Linux</text>
+            <text class="t2" x="30" y="96">PyQt6 · QThread · pyqtSignal</text>
+            <text class="t2" x="30" y="116"><tspan class="only-fr">file d'attente SQLite locale</tspan><tspan class="only-en">local SQLite outbox</tspan></text>
+            <rect class="box mid" x="335" y="20" width="230" height="125" rx="14"/>
+            <text class="t1" x="355" y="52"><tspan class="only-fr">VM serveur</tspan><tspan class="only-en">Server VM</tspan></text>
+            <text class="t2" x="355" y="76">Debian · systemd</text>
+            <text class="t2" x="355" y="96">server.py · socket + select</text>
+            <text class="t2" x="355" y="116"><tspan class="only-fr">arbitrage de la priorité</tspan><tspan class="only-en">priority arbitration</tspan></text>
+            <rect class="box" x="660" y="20" width="230" height="125" rx="14"/>
+            <text class="t1" x="680" y="52"><tspan class="only-fr">VM base de données</tspan><tspan class="only-en">Database VM</tspan></text>
+            <text class="t2" x="680" y="76">Debian · MariaDB · ufw</text>
+            <text class="t2" x="680" y="96"><tspan class="only-fr">5 tables + vue chronologie</tspan><tspan class="only-en">5 tables + timeline view</tspan></text>
+            <text class="t2" x="680" y="116"><tspan class="only-fr">repli SQLite si injoignable</tspan><tspan class="only-en">SQLite fallback if unreachable</tspan></text>
+            <line class="lnk" x1="242" y1="82" x2="331" y2="82" marker-end="url(#ah)"/>
+            <text class="lbl" x="287" y="72" text-anchor="middle">TCP 5050</text>
+            <text class="lbl" x="287" y="104" text-anchor="middle"><tspan class="only-fr">JSON + jeton</tspan><tspan class="only-en">JSON + token</tspan></text>
+            <line class="lnk" x1="567" y1="82" x2="656" y2="82" marker-end="url(#ah)"/>
+            <text class="lbl" x="612" y="72" text-anchor="middle">TCP 3306</text>
+            <text class="lbl" x="612" y="104" text-anchor="middle"><tspan class="only-fr">compte limité</tspan><tspan class="only-en">limited account</tspan></text>
+          </svg>
+          <p class="caption only-fr">Montage testé : interface sur mon PC Windows, serveur sur la VM 192.168.56.102, base sur la VM 192.168.56.104 (Debian 12, VirtualBox, réseau privé hôte). Le même code s'installe aussi sur une seule VM, ou sans VM.</p>
+          <p class="caption only-en">Tested setup: interface on my Windows PC, server on VM 192.168.56.102, database on VM 192.168.56.104 (Debian 12, VirtualBox, host-only network). The same code also installs on a single VM, or with no VM at all.</p>
+        </div>
+      </div>
+
+      <!-- ================= C1 — ADMINISTRER ================= -->
+      <div class="sae-section" id="c1">
+        <div class="comp-head">
+          <div class="comp-num">C1</div>
+          <div>
+            <h3 class="only-fr">Administrer les réseaux et l'Internet</h3>
+            <h3 class="only-en">Administer networks and the Internet</h3>
+            <div class="comp-sub only-fr">BUT2 · niveau 2 · infrastructure de démonstration et déploiement</div>
+            <div class="comp-sub only-en">Year 2 · level 2 · demo infrastructure and deployment</div>
+          </div>
+        </div>
+        <div class="card fiche">
+
+          <div class="fiche-step">
+            <div class="step-n">1</div>
+            <div>
+              <h4 class="only-fr">Contexte de la compétence &amp; situation professionnelle</h4>
+              <h4 class="only-en">Context &amp; professional situation</h4>
+              <p class="only-fr">L'application devait tourner sur une vraie architecture répartie : une VM serveur, une VM base de données et un poste client, sur un réseau privé VirtualBox. En cours de projet est apparue une contrainte forte : le jour de l'évaluation, nous n'aurions pas accès à nos propres VM. Tout devait donc pouvoir être réinstallé de zéro, par n'importe qui, sur des machines quelconques et en nombre non choisi.</p>
+              <p class="only-en">The application had to run on a genuinely distributed setup: a server VM, a database VM and a client machine on a private VirtualBox network. Midway through, a hard constraint appeared: on assessment day we would not have access to our own VMs. Everything therefore had to be reinstallable from scratch, by anyone, on arbitrary machines in whatever number was available.</p>
+              <p class="sp-line only-fr"><b>Situation professionnelle :</b> déployer et administrer l'infrastructure (postes, machines virtuelles, services) qui héberge une application d'entreprise, et la rendre reproductible par un tiers.</p>
+              <p class="sp-line only-en"><b>Professional situation:</b> deploying and administering the infrastructure (machines, VMs, services) that hosts a business application, and making it reproducible by someone else.</p>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">2</div>
+            <div>
+              <h4 class="only-fr">Apprentissages critiques ciblés</h4>
+              <h4 class="only-en">Targeted critical learnings (AC)</h4>
+              <div class="ac-item">
+                <div class="ac-quote"><span class="code">AC21.03</span>« Déployer des postes clients et des solutions virtualisées adaptées à une situation donnée »</div>
+                <p class="ac-why only-fr">J'ai préparé les VM Debian à partir du modèle fourni par l'IUT (clones, deux cartes réseau : NAT pour Internet, réseau privé hôte pour les échanges), choisi une architecture à trois VM adaptée à la démonstration, puis l'ai rendue adaptable à des VM quelconques.</p>
+                <p class="ac-why only-en">I built the Debian VMs from the IUT template (clones, two network adapters: NAT for Internet access, host-only for traffic between machines), chose a three-VM architecture suited to the demo, then made it work on arbitrary VMs.</p>
+              </div>
+              <div class="ac-item">
+                <div class="ac-quote"><span class="code">AC21.04</span>« Déployer des services réseaux avancés »</div>
+                <p class="ac-why only-fr">MariaDB joignable à distance depuis la seule VM serveur, service applicatif géré par systemd et relancé automatiquement, pare-feu ufw ne laissant passer que les ports nécessaires (5050, 3306 depuis le serveur, SSH).</p>
+                <p class="ac-why only-en">MariaDB reachable remotely from the server VM only, the application service managed by systemd and restarted automatically, a ufw firewall that only lets through the ports needed (5050, 3306 from the server, SSH).</p>
+              </div>
+              <div class="ac-item">
+                <div class="ac-quote"><span class="code">AC21.06</span>« Travailler en équipe pour développer ses compétences professionnelles »</div>
+                <p class="ac-why only-fr">Dépôt partagé avec branche protégée et intégration par pull requests, répartition des rôles, et signalement à mon binôme des problèmes trouvés dans son travail plutôt qu'une correction silencieuse.</p>
+                <p class="ac-why only-en">A shared repository with a protected branch and pull-request integration, a division of roles, and raising problems found in my partner's work with him rather than quietly fixing them.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">3</div>
+            <div>
+              <h4 class="only-fr">Description réflexive de l'activité</h4>
+              <h4 class="only-en">Reflective account</h4>
+              <div class="refl-grid only-fr">
+                <p><span class="rk">Ce que j'ai fait</span>J'ai monté les VM, installé MariaDB sur une VM dédiée, puis réalisé un vrai déploiement à deux VM (serveur + base), piloté depuis mon PC Windows. J'ai aussi créé le dépôt, sa règle de protection et sa structure initiale, et intégré chaque contribution par pull request.</p>
+                <p><span class="rk">Démarche</span>J'ai avancé couche par couche, en validant chaque étape avant la suivante : carte réseau et adresse (<code>ip -br a</code>), joignabilité (<code>ping</code>), port à l'écoute (<code>ss -tln</code>, <code>Test-NetConnection</code>), puis service applicatif. Pour la sécurité, j'ai appliqué une défense en profondeur : compte MariaDB limité à l'adresse du serveur <b>et</b> pare-feu, vérifiée en comparant un port filtré (délai d'attente) à un port ouvert.</p>
+                <p><span class="rk">Difficultés</span>Le modèle Debian n'avait pas <code>sudo</code> et posait des problèmes de noyau et de Guest Additions. Une carte réseau restait en « NO-CARRIER » : je la corrigeais sur chaque clone, mais le défaut revenait, car il venait du modèle lui-même. En clonant une VM, deux machines ont reçu la même adresse MAC et se volaient leur adresse IP ; un profil NetworkManager partagé faisait qu'activer une carte désactivait l'autre. Enfin, la redirection de ports NAT de VirtualBox acceptait la connexion puis la fermait quand le serveur était arrêté, ce qui provoquait une boucle de reconnexion dans l'interface.</p>
+                <p><span class="rk">Ce que j'ai appris</span>Corriger un défaut à la source (le modèle) plutôt que sur chaque copie ; ne pas conclure qu'un service tourne parce qu'un port « répond » ; documenter chaque correction pour qu'un autre puisse la refaire. En équipe, j'ai appris à signaler à mon binôme un problème dans son travail (des versions incompatibles dans <code>requirements.txt</code>) plutôt qu'à le corriger dans son dos. Avec le recul, la répartition prévue n'a pas été tenue : nous aurions dû la réviser ouvertement plus tôt.</p>
+              </div>
+              <div class="refl-grid only-en">
+                <p><span class="rk">What I did</span>I built the VMs, installed MariaDB on a dedicated VM, then ran a real two-VM deployment (server + database) driven from my Windows PC. I also created the repository, its protection rule and initial structure, and integrated every contribution through pull requests.</p>
+                <p><span class="rk">Method</span>I worked layer by layer, validating each step before the next: adapter and address (<code>ip -br a</code>), reachability (<code>ping</code>), listening port (<code>ss -tln</code>, <code>Test-NetConnection</code>), then the application service. For security I applied defence in depth: a MariaDB account restricted to the server's address <b>and</b> a firewall, checked by comparing a filtered port (timeout) with an open one.</p>
+                <p><span class="rk">Difficulties</span>The Debian template had no <code>sudo</code> and had kernel and Guest Additions issues. One adapter stayed in "NO-CARRIER": I fixed it on each clone, but it kept coming back because the fault was in the template itself. Cloning gave two machines the same MAC address, so they stole each other's IP; a shared NetworkManager profile meant bringing one adapter up took the other down. Finally, VirtualBox NAT port forwarding accepted then immediately closed connections while the server was down, which sent the interface into a reconnection loop.</p>
+                <p><span class="rk">What I learned</span>Fix a fault at its source (the template) rather than on every copy; don't conclude a service is running because a port "answers"; document each fix so someone else can repeat it. As a team member, I learned to raise a problem in my partner's work (incompatible versions in <code>requirements.txt</code>) instead of fixing it behind his back. Looking back, our planned split didn't hold, and we should have revised it openly sooner.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">4</div>
+            <div>
+              <h4 class="only-fr">Traces et preuves vérifiables</h4>
+              <h4 class="only-en">Verifiable evidence</h4>
+              <div class="proofs">
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Commit</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/commit/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558" target="_blank" rel="noopener">c79f91e · v20 : déploiement 1-3 VM, journalisation sans perte, docs, Bilan et IA-graphie</a></div>
+                  <p class="pnote only-fr">Auteur : Nail067 (moi), 15/11/2026. Contient les scripts d'installation des VM, le service systemd, les pare-feux et la fiche procédurale. Réalisé avec assistance IA, testé sur mes VM.</p>
+                  <p class="pnote only-en">Author: Nail067 (me), 15/11/2026. Contains the VM install scripts, systemd service, firewalls and deployment sheet. Built with AI assistance, tested on my VMs.</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/scripts/vm_database_setup.sh#L29-L35" target="_blank" rel="noopener">scripts/vm_database_setup.sh, lignes 29-35</a></div>
+                  <pre class="code-ex"><span class="k">echo</span> <span class="s">"[4/5] Compte applicatif limité à la VM Serveur (SELECT/INSERT/UPDATE/DELETE)"</span>
+mariadb &lt;&lt;SQL
+CREATE USER IF NOT EXISTS 'carrefour'@'${SRV_IP}' IDENTIFIED BY '${DB_PASS}';
+ALTER USER 'carrefour'@'${SRV_IP}' IDENTIFIED BY '${DB_PASS}';
+GRANT SELECT, INSERT, UPDATE, DELETE ON carrefour.* TO 'carrefour'@'${SRV_IP}';
+FLUSH PRIVILEGES;
+SQL</pre>
+                  <p class="pnote only-fr">Le compte n'existe que depuis l'adresse de la VM serveur et n'a aucun droit d'administration (pas de DROP, pas de GRANT).</p>
+                  <p class="pnote only-en">The account only exists from the server VM's address and has no admin rights (no DROP, no GRANT).</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/scripts/vm_database_firewall.sh#L10-L14" target="_blank" rel="noopener">scripts/vm_database_firewall.sh, lignes 10-14</a></div>
+                  <pre class="code-ex">ufw default deny incoming
+ufw default allow outgoing
+ufw allow from <span class="s">"$SRV"</span> to any port 3306 proto tcp comment <span class="s">'MariaDB depuis la VM Serveur'</span>
+ufw allow from <span class="s">"$SSH_DEPUIS"</span> to any port 22 proto tcp comment <span class="s">'SSH administration'</span>
+ufw --force enable</pre>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Doc</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/deploy/FICHE_PROCEDURALE.md" target="_blank" rel="noopener">deploy/FICHE_PROCEDURALE.md</a></div>
+                  <p class="pnote only-fr">Procédure de déploiement pas à pas sur notre réseau VirtualBox, et annexe du README sur la préparation de deux VM (MAC, profils NetworkManager).</p>
+                  <p class="pnote only-en">Step-by-step deployment procedure for our VirtualBox network, plus the README appendix on preparing two VMs (MAC addresses, NetworkManager profiles).</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Git</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/commit/0288fa1ad4231b3378d9ec75a738f69401130bf1" target="_blank" rel="noopener">0288fa1 · structure du projet</a> · <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/commit/e6ba09743174bacf34ba974b019d6501eaf30aa8" target="_blank" rel="noopener">e6ba097 · .gitignore / .gitattributes</a> · <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/pulls?q=is%3Apr+is%3Amerged" target="_blank" rel="noopener">pull requests #1 à #9</a></div>
+                  <p class="pnote only-fr">Commits dont je suis l'auteur (29/09/2026) et pull requests de mon binôme que j'ai relues et fusionnées sur la branche protégée.</p>
+                  <p class="pnote only-en">Commits I authored (29/09/2026) and my partner's pull requests that I reviewed and merged into the protected branch.</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">Les VM dans VirtualBox</span><span class="only-en">The VMs in VirtualBox</span></div>
+                  <figure class="shot"><img src="assets/projets/sae302-virtualbox.png" alt="VM serveur et VM base dans VirtualBox" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-virtualbox.png</div>
+                    <figcaption class="only-fr">VM serveur et VM base, chacune avec une carte NAT et une carte réseau privé hôte.</figcaption>
+                    <figcaption class="only-en">Server VM and database VM, each with a NAT adapter and a host-only adapter.</figcaption></figure>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">Recette de l'installation serveur</span><span class="only-en">Server install acceptance</span></div>
+                  <figure class="shot"><img src="assets/projets/sae302-install-serveur.png" alt="Fin de l'installation du serveur" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-install-serveur.png</div>
+                    <figcaption class="only-fr">Fin de <code>sudo ./install.sh serveur</code> : auto-test « tout est conforme », moteur mariadb, adresse et jeton à utiliser depuis le PC.</figcaption>
+                    <figcaption class="only-en">End of <code>sudo ./install.sh serveur</code>: self-test "tout est conforme", mariadb engine, address and token to use from the PC.</figcaption></figure>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ================= C2 — CONNECTER ================= -->
+      <div class="sae-section" id="c2">
+        <div class="comp-head">
+          <div class="comp-num">C2</div>
+          <div>
+            <h3 class="only-fr">Connecter les entreprises et les usagers</h3>
+            <h3 class="only-en">Connect companies and users</h3>
+            <div class="comp-sub only-fr">BUT2 · niveau 2 · analyse et remise en question du cahier des charges</div>
+            <div class="comp-sub only-en">Year 2 · level 2 · analysing and challenging the specification</div>
+          </div>
+        </div>
+        <div class="card fiche">
+
+          <div class="fiche-step">
+            <div class="step-n">1</div>
+            <div>
+              <h4 class="only-fr">Contexte de la compétence &amp; situation professionnelle</h4>
+              <h4 class="only-en">Context &amp; professional situation</h4>
+              <p class="only-fr">Le client (fictif) est le service de circulation de la Ville de Colmar. Nous avons rédigé le cahier des charges au début du projet (rendu le 24/09/2026) : il prévoyait une application web (FastAPI, WebSocket, HTML/CSS) et hiérarchisait les fonctionnalités avec la méthode MoSCoW. Or la pile technique officielle de la SAÉ imposait PyQt6 et des sockets bruts, et interdisait les frameworks réseau de haut niveau.</p>
+              <p class="only-en">The (fictional) client is the City of Colmar's traffic department. We wrote the specification at the start of the project (submitted 24/09/2026): it planned a web application (FastAPI, WebSocket, HTML/CSS) and ranked features with the MoSCoW method. However, the official technical stack for the SAÉ required PyQt6 and raw sockets, and banned high-level network frameworks.</p>
+              <p class="sp-line only-fr"><b>Situation professionnelle :</b> analyser le besoin d'un client, le confronter aux contraintes techniques imposées, et arbitrer puis tracer les écarts.</p>
+              <p class="sp-line only-en"><b>Professional situation:</b> analysing a client's needs, checking them against imposed technical constraints, then deciding on and recording the gaps.</p>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">2</div>
+            <div>
+              <h4 class="only-fr">Apprentissages critiques ciblés</h4>
+              <h4 class="only-en">Targeted critical learnings (AC)</h4>
+              <div class="ac-item">
+                <div class="ac-quote"><span class="code">AC22.05</span>« Capacité à questionner un cahier des charges RT »</div>
+                <p class="ac-why only-fr">J'ai repéré que notre propre cahier des charges contredisait la pile imposée, puis je l'ai réinterrogé une seconde fois face à la contrainte d'évaluation (VM quelconques). Les écarts sont tracés fonctionnalité par fonctionnalité, de la grille MoSCoW jusqu'au bilan.</p>
+                <p class="ac-why only-en">I spotted that our own specification contradicted the imposed stack, then questioned it a second time against the assessment constraint (arbitrary VMs). The gaps are recorded feature by feature, from the MoSCoW grid to the final review.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">3</div>
+            <div>
+              <h4 class="only-fr">Description réflexive de l'activité</h4>
+              <h4 class="only-en">Reflective account</h4>
+              <div class="refl-grid only-fr">
+                <p><span class="rk">Ce que j'ai fait</span>En mettant en place le projet (fin septembre), j'ai relevé la contradiction : FastAPI et les WebSockets étaient incompatibles avec l'obligation d'utiliser PyQt6 et des sockets bruts. Nous avons suivi la pile imposée et justifié l'écart dans le bilan. Plus tard, la contrainte d'évaluation m'a fait remettre en question une seconde fois ce que nous livrions : notre installation, écrite pour notre propre réseau VirtualBox, n'aurait fonctionné nulle part ailleurs.</p>
+                <p><span class="rk">Démarche</span>J'ai relu le cahier des charges ligne à ligne avec la grille MoSCoW et comparé chaque fonctionnalité promise à ce que faisait réellement le code (revue menée avec l'aide de l'IA, version v14), pour décider quoi corriger en priorité.</p>
+                <p><span class="rk">Difficultés</span>Nous avons laissé la technique prendre le pas sur le besoin du client : beaucoup de temps sur la fiabilité et le déploiement (environ 150 h au lieu des 120 h prévues), alors que trois « Should have » sont restés non réalisés : piétons, plusieurs carrefours, double vérification du signal.</p>
+                <p><span class="rk">Ce que j'ai appris</span>Un cahier des charges n'est pas figé : il faut le confronter tôt aux contraintes et faire valider les écarts, plutôt que de les constater à la fin. Nous l'avons écrit dans le bilan : il faut terminer les fonctionnalités essentielles avant d'ajouter des améliorations.</p>
+              </div>
+              <div class="refl-grid only-en">
+                <p><span class="rk">What I did</span>While setting up the project (late September), I flagged the contradiction: FastAPI and WebSockets were incompatible with the requirement to use PyQt6 and raw sockets. We followed the imposed stack and justified the deviation in the review. Later, the assessment constraint made me question what we were delivering a second time: our installer, written for our own VirtualBox network, would not have worked anywhere else.</p>
+                <p><span class="rk">Method</span>I reread the specification line by line against the MoSCoW grid and compared each promised feature with what the code actually did (a review carried out with AI help, version v14), to decide what to fix first.</p>
+                <p><span class="rk">Difficulties</span>We let the technical work take over from the client's needs: a lot of time went into reliability and deployment (about 150 h instead of the planned 120 h), while three "Should have" items were never delivered: pedestrians, multiple junctions, double verification of the signal.</p>
+                <p><span class="rk">What I learned</span>A specification isn't set in stone: check it against the constraints early and get deviations approved, rather than discovering them at the end. As we wrote in the review, finish the essential features before adding improvements.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">4</div>
+            <div>
+              <h4 class="only-fr">Traces et preuves vérifiables</h4>
+              <h4 class="only-en">Verifiable evidence</h4>
+              <div class="proofs">
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">CDC</span><span class="only-fr">Extrait du cahier des charges, §2.3 « Frameworks et bibliothèques envisagés »</span><span class="only-en">Specification excerpt, §2.3 "Planned frameworks and libraries"</span></div>
+                  <blockquote class="cdc">► FastAPI : serveur applicatif et API du moteur de simulation […]<br>► WebSockets natifs (FastAPI) : communication temps réel entre serveur et client […]</blockquote>
+                  <p class="pnote only-fr">Choix initial, ensuite remplacé par PyQt6 + sockets TCP + MariaDB pour respecter la pile imposée. Cahier des charges déposé par mon binôme : <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/commit/779945cbaf4d00335d51c45deb9fd00a2d5191ef" target="_blank" rel="noopener">commit 779945c</a>.</p>
+                  <p class="pnote only-en">Initial choice, later replaced by PyQt6 + TCP sockets + MariaDB to comply with the imposed stack. Specification uploaded by my partner: <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/commit/779945cbaf4d00335d51c45deb9fd00a2d5191ef" target="_blank" rel="noopener">commit 779945c</a>.</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">CDC</span><span class="only-fr">Grille MoSCoW du cahier des charges, confrontée au livrable final</span><span class="only-en">The specification's MoSCoW grid, checked against the final delivery</span></div>
+                  <div class="table-scroll">
+                    <table class="moscow only-fr">
+                      <tr><th>Fonctionnalité (CDC)</th><th>Priorité</th><th>État final (bilan)</th></tr>
+                      <tr><td>Simulation du carrefour, signal de priorité, mode priorité, retour au cycle normal, interface</td><td>Must have</td><td><span class="st ok">réalisé</span></td></tr>
+                      <tr><td>Choix du véhicule d'urgence (police, pompiers, SAMU)</td><td>Should have</td><td><span class="st ok">réalisé</span></td></tr>
+                      <tr><td>Gestion de plusieurs carrefours</td><td>Should have</td><td><span class="st no">non réalisé</span> deux types de carrefour, un à la fois</td></tr>
+                      <tr><td>Prise en compte des piétons</td><td>Should have</td><td><span class="st no">non réalisé</span></td></tr>
+                      <tr><td>Sécurisation renforcée du signal</td><td>Should have</td><td><span class="st part">partiel</span> jeton partagé, sans double vérification</td></tr>
+                      <tr><td>Visualisation des bouchons</td><td>Could have</td><td><span class="st part">partiel</span> détectés et journalisés, non affichés</td></tr>
+                      <tr><td>Piste cyclable, écran embarqué</td><td>Could have</td><td><span class="st no">non réalisé</span></td></tr>
+                    </table>
+                    <table class="moscow only-en">
+                      <tr><th>Feature (specification)</th><th>Priority</th><th>Final status (review)</th></tr>
+                      <tr><td>Junction simulation, priority signal, priority mode, return to normal cycle, interface</td><td>Must have</td><td><span class="st ok">done</span></td></tr>
+                      <tr><td>Choice of emergency vehicle (police, fire, ambulance)</td><td>Should have</td><td><span class="st ok">done</span></td></tr>
+                      <tr><td>Multiple junctions</td><td>Should have</td><td><span class="st no">not done</span> two junction types, one at a time</td></tr>
+                      <tr><td>Pedestrians</td><td>Should have</td><td><span class="st no">not done</span></td></tr>
+                      <tr><td>Hardened priority signal</td><td>Should have</td><td><span class="st part">partial</span> shared token, no double verification</td></tr>
+                      <tr><td>Congestion display</td><td>Could have</td><td><span class="st part">partial</span> detected and logged, not shown</td></tr>
+                      <tr><td>Cycle lane, in-vehicle display</td><td>Could have</td><td><span class="st no">not done</span></td></tr>
+                    </table>
+                  </div>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">PDF</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/Bilan_Projet.pdf" target="_blank" rel="noopener">Bilan_Projet.pdf, §1 et §4</a> · <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113#10-périmètre-de-cette-version" target="_blank" rel="noopener">README §10 « Périmètre de cette version »</a></div>
+                  <p class="pnote only-fr">Justification du changement d'architecture, tableau MoSCoW et dépassement de 25 % du temps prévu.</p>
+                  <p class="pnote only-en">Rationale for the architecture change, the MoSCoW table and the 25% time overrun.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ================= C3 — CRÉER ================= -->
+      <div class="sae-section" id="c3">
+        <div class="comp-head">
+          <div class="comp-num">C3</div>
+          <div>
+            <h3 class="only-fr">Créer des outils et applications informatiques pour les R&amp;T</h3>
+            <h3 class="only-en">Build software tools and applications for networks</h3>
+            <div class="comp-sub only-fr">BUT2 · niveau 2 · scripts, protocole client/serveur, base de données</div>
+            <div class="comp-sub only-en">Year 2 · level 2 · scripts, client/server protocol, database</div>
+          </div>
+        </div>
+        <div class="card fiche">
+
+          <div class="fiche-step">
+            <div class="step-n">1</div>
+            <div>
+              <h4 class="only-fr">Contexte de la compétence &amp; situation professionnelle</h4>
+              <h4 class="only-en">Context &amp; professional situation</h4>
+              <p class="only-fr">L'application est un client/serveur Python sur sockets bruts : le poste IHM envoie ses demandes de priorité et ses événements au serveur, qui les enregistre en base. Après une revue du code (v14), j'ai pris en charge trois chantiers : l'automatisation de l'installation, la base de données, et une journalisation sans perte quand le serveur, le réseau ou la base tombent.</p>
+              <p class="only-en">The application is a Python client/server over raw sockets: the GUI client sends its priority requests and events to the server, which stores them in the database. After a code review (v14), I took on three workstreams: automating installation, the database, and loss-free logging when the server, network or database goes down.</p>
+              <p class="sp-line only-fr"><b>Situation professionnelle :</b> développer et fiabiliser une application communicante et les outils qui la déploient, à usage interne d'une équipe.</p>
+              <p class="sp-line only-en"><b>Professional situation:</b> developing and hardening a networked application and the tools that deploy it, for in-house use by a team.</p>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">2</div>
+            <div>
+              <h4 class="only-fr">Apprentissages critiques ciblés</h4>
+              <h4 class="only-en">Targeted critical learnings (AC)</h4>
+              <div class="ac-item">
+                <div class="ac-quote"><span class="code">AC23.01</span>« Automatiser l'administration système avec des scripts »</div>
+                <p class="ac-why only-fr"><code>install.sh</code> installe une VM en une commande selon son rôle (base, serveur ou les deux), sans toucher à son réseau, génère les secrets et se termine par un auto-test. Il peut être relancé sans risque (idempotent).</p>
+                <p class="ac-why only-en"><code>install.sh</code> sets up a VM in one command according to its role (database, server or both) without touching its network, generates the secrets and ends with a self-test. It is safe to rerun (idempotent).</p>
+              </div>
+              <div class="ac-item">
+                <div class="ac-quote"><span class="code">AC23.03</span>« Utiliser un protocole réseau pour programmer une application client/serveur »</div>
+                <p class="ac-why only-fr">Protocole applicatif sur TCP : trames JSON délimitées par un saut de ligne, poignée de main <code>hello</code> avec jeton, événements envoyés par lots numérotés et acquittés (<code>ack</code>). J'ai diagnostiqué deux boucles de reconnexion à ce niveau.</p>
+                <p class="ac-why only-en">An application protocol over TCP: newline-delimited JSON frames, a <code>hello</code> handshake with a token, and events sent in numbered batches that the server acknowledges (<code>ack</code>). I diagnosed two reconnection loops at this layer.</p>
+              </div>
+              <div class="ac-item">
+                <div class="ac-quote"><span class="code">AC23.04</span>« Installer, administrer un système de gestion de données »</div>
+                <p class="ac-why only-fr">MariaDB sur une VM dédiée : schéma de 5 tables et une vue de chronologie, compte applicatif aux droits minimaux, sauvegarde, reconnexion automatique et repli SQLite si la base est injoignable.</p>
+                <p class="ac-why only-en">MariaDB on a dedicated VM: a 5-table schema plus a timeline view, a least-privilege application account, backups, automatic reconnection and a SQLite fallback when the database is unreachable.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">3</div>
+            <div>
+              <h4 class="only-fr">Description réflexive de l'activité</h4>
+              <h4 class="only-en">Reflective account</h4>
+              <div class="refl-grid only-fr">
+                <p><span class="rk">Ce que j'ai fait</span>Ce code a été produit avec l'assistance de Claude, puis testé, corrigé et intégré par moi (commit c79f91e). Mon rôle a été de fixer les contraintes (une VM quelconque, aucun secret dans le dépôt, aucun événement perdu), de valider chaque version par des installations réelles et de mener les tests de panne.</p>
+                <p><span class="rk">Démarche</span>Des tests de panne systématiques pendant une intervention d'urgence : arrêt du serveur (<code>systemctl stop carrefour-serveur</code>), arrêt de MariaDB, extinction de la VM base. Je vérifiais ensuite dans la chronologie en base que rien n'était perdu ni enregistré deux fois. Chaque défaut trouvé est devenu un test automatisé.</p>
+                <p><span class="rk">Difficultés</span>Ces tests ont révélé des défauts que l'IA n'avait pas anticipés : les événements étaient perdus pendant une coupure ; après un redémarrage du serveur, un ancien message en file partait avant la poignée de main <code>hello</code>, le serveur fermait la connexion, et cela recommençait en boucle ; un serveur démarré avant sa base basculait définitivement sur SQLite au lieu de l'attendre.</p>
+                <p><span class="rk">Ce que j'ai appris</span>TCP garantit que les octets arrivent, pas que le serveur a enregistré l'événement : d'où la file locale qui ne supprime un événement qu'après <code>ack</code>. Côté base, le principe du moindre privilège. Et sur l'IA : elle accélère beaucoup l'écriture, mais elle ne remplace ni les tests sur une vraie infrastructure, ni le fait de comprendre le code que l'on signe.</p>
+                <p><span class="rk">Limite</span>J'avais aussi préparé, avec l'IA, un module de signature HMAC-SHA256 (défi aléatoire et numéro de séquence, contre le rejeu et l'usurpation), avec ses tests. Il n'a pas été intégré : la version finale se contente d'un jeton partagé. C'est la partie que je regrette le plus, car c'est celle qui se rapproche le plus de mon projet en cybersécurité.</p>
+              </div>
+              <div class="refl-grid only-en">
+                <p><span class="rk">What I did</span>This code was produced with Claude's help, then tested, fixed and integrated by me (commit c79f91e). My role was to set the constraints (any VM, no secrets in the repository, no lost events), to validate each version with real installs, and to run the failure tests.</p>
+                <p><span class="rk">Method</span>Systematic failure tests during an emergency run: stopping the server (<code>systemctl stop carrefour-serveur</code>), stopping MariaDB, powering off the database VM. I then checked the database timeline to confirm nothing was lost or stored twice. Every defect found became an automated test.</p>
+                <p><span class="rk">Difficulties</span>These tests exposed defects the AI had not foreseen: events were lost during an outage; after a server restart, an old queued message went out before the <code>hello</code> handshake, the server closed the connection, and the cycle repeated endlessly; a server started before its database switched permanently to SQLite instead of waiting for it.</p>
+                <p><span class="rk">What I learned</span>TCP guarantees the bytes arrive, not that the server stored the event: hence the local queue that only deletes an event after an <code>ack</code>. On the database side, least privilege. And about AI: it speeds up writing a great deal, but it replaces neither testing on real infrastructure nor understanding the code you put your name to.</p>
+                <p><span class="rk">Limitation</span>I had also prepared, with AI help, an HMAC-SHA256 signing module (random challenge plus sequence number, against replay and spoofing), with its tests. It was never integrated: the final version only uses a shared token. That's the part I regret most, as it's the closest to my cybersecurity goals.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="fiche-step">
+            <div class="step-n">4</div>
+            <div>
+              <h4 class="only-fr">Traces et preuves vérifiables</h4>
+              <h4 class="only-en">Verifiable evidence</h4>
+              <div class="proofs">
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/install.sh#L65-L75" target="_blank" rel="noopener">install.sh, lignes 65-75</a></div>
+                  <pre class="code-ex"><span class="c"># Mot de passe de la base : imposé (--mdp / carrefour.local.conf), sinon réutilisé, sinon généré.</span>
+mot_de_passe_base() {
+  if [[ -z "$DB_PASSWORD" &amp;&amp; -s "$SECRETS/db_password" ]]; then DB_PASSWORD="$(&lt;"$SECRETS/db_password")"; fi
+  ...
+  if [[ -z "$DB_PASSWORD" ]]; then DB_PASSWORD="$(secret_aleatoire 20)"; fi
+  ...
+    mkdir -p "$SECRETS"; umask 077; printf '%s' "$DB_PASSWORD" &gt; "$SECRETS/db_password"; chmod 600 "$SECRETS/db_password"
+}</pre>
+                  <p class="pnote only-fr">Le secret est généré sur la VM, rangé dans <code>/etc/carrefour/</code> en droits 600, et réutilisé si l'on relance le script : il n'est jamais versionné.</p>
+                  <p class="pnote only-en">The secret is generated on the VM, stored in <code>/etc/carrefour/</code> with mode 600, and reused if the script is rerun: it is never committed.</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/client/outbox.py#L72-L77" target="_blank" rel="noopener">client/outbox.py, lignes 72-77</a></div>
+                  <pre class="code-ex"><span class="k">def</span> acquitter(self, n: int):
+    <span class="s">"""Supprime les événements enregistrés par le serveur (numéros &lt;= n) ; ne garde que les 50 dernières sessions."""</span>
+    self.conn.execute(<span class="s">"DELETE FROM attente WHERE n &lt;= ?"</span>, (int(n),))
+    ...
+    self.conn.commit()</pre>
+                  <p class="pnote only-fr">Un événement ne quitte la file locale (SQLite sur le poste) qu'après l'acquittement du serveur : c'est ce qui garantit l'absence de perte.</p>
+                  <p class="pnote only-en">An event only leaves the local queue (SQLite on the client) once the server has acknowledged it, which is what guarantees nothing is lost.</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/server/database.py#L88-L99" target="_blank" rel="noopener">server/database.py, lignes 88-99</a></div>
+                  <pre class="code-ex"><span class="k">def</span> _echec(self, exc):
+    <span class="s">"""Note une connexion MariaDB impossible : plus de tentative avant RETRY_S secondes (pas de blocage du serveur)."""</span>
+    self.conn = None
+    self._retry_after = time.monotonic() + RETRY_S
+    log.error(<span class="s">"MariaDB indisponible (%s) ; nouvelle tentative dans %d s"</span>, exc, RETRY_S)</pre>
+                  <p class="pnote only-fr">Correction du défaut « serveur démarré avant la base » : le serveur continue de répondre et retente la connexion toutes les 10 s.</p>
+                  <p class="pnote only-en">Fix for the "server started before the database" defect: the server keeps answering and retries the connection every 10 s.</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">Tests</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/tests/test_reprise.py#L98" target="_blank" rel="noopener">test_coupure_puis_reprise_sans_perte_ni_doublon</a> · <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/tests/test_config.py#L55" target="_blank" rel="noopener">test_aucun_secret_dans_le_depot</a></div>
+                  <pre class="code-ex">$ python -m unittest discover -s tests
+.........................................
+----------------------------------------------------------------------
+Ran 41 tests in 15.831s
+
+OK</pre>
+                  <p class="pnote only-fr">Recette automatisée : reprise après coupure, redémarrage du serveur, panne de base, absence de secret dans le dépôt. Aucun serveur MariaDB ni affichage nécessaires.</p>
+                  <p class="pnote only-en">Automated acceptance: recovery after an outage, server restart, database failure, no secrets in the repository. Needs neither a MariaDB server nor a display.</p>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">Chronologie d'une intervention après une coupure</span><span class="only-en">Emergency timeline after an outage</span></div>
+                  <figure class="shot"><img src="assets/projets/sae302-chronologie.png" alt="Onglet Base de données, chronologie d'une intervention" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-chronologie.png</div>
+                    <figcaption class="only-fr">Onglet « Base de données → ★ Chronologie » après un arrêt du serveur pendant l'intervention : tout est enregistré, aux heures réelles.</figcaption>
+                    <figcaption class="only-en">"Base de données → ★ Chronologie" tab after stopping the server mid-run: everything is stored, with the real timestamps.</figcaption></figure>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">L'interface en mode priorité</span><span class="only-en">The interface in priority mode</span></div>
+                  <figure class="shot"><img src="assets/projets/sae302-ihm.png" alt="Interface PyQt6 du carrefour connecté" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-ihm.png</div>
+                    <figcaption class="only-fr">Véhicule d'urgence au carrefour à feux : feu vert sur sa seule voie, « Serveur connecté » et moteur mariadb affichés.</figcaption>
+                    <figcaption class="only-en">Emergency vehicle at the signal-controlled junction: green on its lane only, "Serveur connecté" and the mariadb engine shown.</figcaption></figure>
+                </div>
+                <div class="proof">
+                  <div class="proof-head"><span class="ptype">PDF</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/IAGraphie.pdf" target="_blank" rel="noopener">IAGraphie.pdf</a></div>
+                  <p class="pnote only-fr">Cartographie de l'usage de l'IA, version par version, avec pour chaque phase notre part et notre vérification.</p>
+                  <p class="pnote only-en">A version-by-version map of how AI was used, with our own part and checks for each phase.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ================= BILAN ================= -->
+      <div class="sae-section" id="bilan">
+        <h3 class="only-fr">Bilan personnel</h3>
+        <h3 class="only-en">Personal review</h3>
+        <div class="comp-reflect">
+          <p class="only-fr">Cette SAÉ m'a surtout fait progresser sur la partie « exploitation » d'une application : la déployer ailleurs que chez soi, la faire survivre aux pannes, et la documenter pour un tiers. C'est aussi là que se trouvent mes limites : je n'ai pas écrit le cœur de l'application, et la sécurisation du signal, qui me tenait à cœur, est restée partielle. Sur le prochain projet, je veux m'engager plus tôt sur le code métier, faire valider les écarts au cahier des charges dès qu'ils apparaissent, et terminer les fonctionnalités prioritaires avant de fiabiliser.</p>
+          <p class="only-en">This project mostly developed the "operations" side of an application for me: deploying it somewhere other than my own machine, keeping it alive through failures, and documenting it for someone else. It also shows my limits: I didn't write the core of the application, and the signal security I cared about stayed partial. On the next project, I want to commit to the core code earlier, get deviations from the specification approved as soon as they appear, and finish the priority features before hardening.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-ghost" href="projects.html"><span class="only-fr">← Retour aux projets</span><span class="only-en">← Back to projects</span></a>
+          <a class="btn btn-primary" href="contact.html"><span class="only-fr">Me contacter</span><span class="only-en">Get in touch</span></a>
+        </div>
+      </div>
+
+    </section>
+  </div>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
