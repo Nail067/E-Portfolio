@@ -5,7 +5,7 @@ thème clair/sombre, structuré autour des trois compétences du référentiel
 (**Administrer**, **Connecter**, **Créer**) avec, pour chacune, contexte, AC/CE/SP,
 traces et réflexion.
 
-🔗 **Site en ligne :** https://TON-PSEUDO.github.io/portfolio/  *(à compléter une fois GitHub Pages activé)*
+🔗 **Site en ligne :** https: https://nail067.github.io/E-Portfolio/.
 
 ## Lancer en local
 Ouvrir `index.html` dans un navigateur, ou utiliser l'extension *Live Server* de VS Code.
