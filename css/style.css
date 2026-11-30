@@ -497,3 +497,5 @@ table.moscow th { font-family: var(--font-mono); font-size: 11px; letter-spacing
 /* Les blocs de code et les longs liens ne doivent pas élargir la fiche sur mobile */
 .fiche-step > div, .proof { min-width: 0; }
 .proof-head a, .proof-head span { overflow-wrap: anywhere; }
+figure.shot a { display: block; cursor: zoom-in; }
+figure.shot.missing a { display: none; }

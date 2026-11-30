@@ -130,8 +130,8 @@
             <text class="lbl" x="612" y="72" text-anchor="middle">TCP 3306</text>
             <text class="lbl" x="612" y="104" text-anchor="middle"><tspan class="only-fr">compte limité</tspan><tspan class="only-en">limited account</tspan></text>
           </svg>
-          <p class="caption only-fr">Montage testé : interface sur mon PC Windows, serveur sur la VM 192.168.56.102, base sur la VM 192.168.56.104 (Debian 12, VirtualBox, réseau privé hôte). Le même code s'installe aussi sur une seule VM, ou sans VM.</p>
-          <p class="caption only-en">Tested setup: interface on my Windows PC, server on VM 192.168.56.102, database on VM 192.168.56.104 (Debian 12, VirtualBox, host-only network). The same code also installs on a single VM, or with no VM at all.</p>
+          <p class="caption only-fr">Montage testé : interface sur mon PC Windows, serveur sur la VM 192.168.56.105, base MariaDB sur une seconde VM (Debian 12, VirtualBox, réseau privé hôte). Le même code s'installe aussi sur une seule VM, ou sans VM.</p>
+          <p class="caption only-en">Tested setup: interface on my Windows PC, server on VM 192.168.56.105, MariaDB on a second VM (Debian 12, VirtualBox, host-only network). The same code also installs on a single VM, or with no VM at all.</p>
         </div>
       </div>
 
@@ -215,7 +215,7 @@
                   <p class="pnote only-en">Author: Nail067 (me), 15/11/2026. Contains the VM install scripts, systemd service, firewalls and deployment sheet. Built with AI assistance, tested on my VMs.</p>
                 </div>
                 <div class="proof">
-                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/scripts/vm_database_setup.sh#L29-L35" target="_blank" rel="noopener">scripts/vm_database_setup.sh, lignes 29-35</a></div>
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/scripts/vm_database_setup.sh#L29-L35" target="_blank" rel="noopener">scripts/vm_database_setup.sh, <span class="only-fr">lignes</span><span class="only-en">lines</span> 29-35</a></div>
                   <pre class="code-ex"><span class="k">echo</span> <span class="s">"[4/5] Compte applicatif limité à la VM Serveur (SELECT/INSERT/UPDATE/DELETE)"</span>
 mariadb &lt;&lt;SQL
 CREATE USER IF NOT EXISTS 'carrefour'@'${SRV_IP}' IDENTIFIED BY '${DB_PASS}';
@@ -227,7 +227,7 @@ SQL</pre>
                   <p class="pnote only-en">The account only exists from the server VM's address and has no admin rights (no DROP, no GRANT).</p>
                 </div>
                 <div class="proof">
-                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/scripts/vm_database_firewall.sh#L10-L14" target="_blank" rel="noopener">scripts/vm_database_firewall.sh, lignes 10-14</a></div>
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/scripts/vm_database_firewall.sh#L10-L14" target="_blank" rel="noopener">scripts/vm_database_firewall.sh, <span class="only-fr">lignes</span><span class="only-en">lines</span> 10-14</a></div>
                   <pre class="code-ex">ufw default deny incoming
 ufw default allow outgoing
 ufw allow from <span class="s">"$SRV"</span> to any port 3306 proto tcp comment <span class="s">'MariaDB depuis la VM Serveur'</span>
@@ -246,15 +246,15 @@ ufw --force enable</pre>
                 </div>
                 <div class="proof">
                   <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">Les VM dans VirtualBox</span><span class="only-en">The VMs in VirtualBox</span></div>
-                  <figure class="shot"><img src="assets/projets/sae302-virtualbox.png" alt="VM serveur et VM base dans VirtualBox" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-virtualbox.png</div>
-                    <figcaption class="only-fr">VM serveur et VM base, chacune avec une carte NAT et une carte réseau privé hôte.</figcaption>
-                    <figcaption class="only-en">Server VM and database VM, each with a NAT adapter and a host-only adapter.</figcaption></figure>
+                  <figure class="shot"><a href="assets/projets/sae302-virtualbox.png" target="_blank" rel="noopener" title="Agrandir"><img src="assets/projets/sae302-virtualbox.png" alt="VM serveur et VM base dans VirtualBox" onerror="this.closest('figure').classList.add('missing')"></a><div class="ph">capture à ajouter · assets/projets/sae302-virtualbox.png</div>
+                    <figcaption class="only-fr">Les deux VM Debian 12 en fonctionnement. Détail de la VM serveur : 4 Go de RAM, carte 1 en NAT (Internet), carte 2 sur le réseau privé hôte (échanges avec le PC et la base).</figcaption>
+                    <figcaption class="only-en">Both Debian 12 VMs running. Server VM details: 4 GB RAM, adapter 1 on NAT (Internet), adapter 2 on the host-only network (traffic with the PC and the database).</figcaption></figure>
                 </div>
                 <div class="proof">
                   <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">Recette de l'installation serveur</span><span class="only-en">Server install acceptance</span></div>
-                  <figure class="shot"><img src="assets/projets/sae302-install-serveur.png" alt="Fin de l'installation du serveur" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-install-serveur.png</div>
-                    <figcaption class="only-fr">Fin de <code>sudo ./install.sh serveur</code> : auto-test « tout est conforme », moteur mariadb, adresse et jeton à utiliser depuis le PC.</figcaption>
-                    <figcaption class="only-en">End of <code>sudo ./install.sh serveur</code>: self-test "tout est conforme", mariadb engine, address and token to use from the PC.</figcaption></figure>
+                  <figure class="shot"><a href="assets/projets/sae302-install-serveur.png" target="_blank" rel="noopener" title="Agrandir"><img src="assets/projets/sae302-install-serveur.png" alt="Fin de l'installation du serveur" onerror="this.closest('figure').classList.add('missing')"></a><div class="ph">capture à ajouter · assets/projets/sae302-install-serveur.png</div>
+                    <figcaption class="only-fr">Fin de <code>sudo ./install.sh serveur</code> sur la VM serveur : service systemd actif, 15 contrôles [OK] contre la base MariaDB distante (dont une intervention complète et sa chronologie), puis l'adresse et le jeton à utiliser depuis le PC. Le jeton visible est celui de la démonstration.</figcaption>
+                    <figcaption class="only-en">End of <code>sudo ./install.sh serveur</code> on the server VM: systemd service active, 15 [OK] checks against the remote MariaDB database (including a full emergency run and its timeline), then the address and token to use from the PC. The token shown is the demo one.</figcaption></figure>
                 </div>
               </div>
             </div>
@@ -359,8 +359,8 @@ ufw --force enable</pre>
                   </div>
                 </div>
                 <div class="proof">
-                  <div class="proof-head"><span class="ptype">PDF</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/Bilan_Projet.pdf" target="_blank" rel="noopener">Bilan_Projet.pdf, §1 et §4</a> · <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113#10-périmètre-de-cette-version" target="_blank" rel="noopener">README §10 « Périmètre de cette version »</a></div>
-                  <p class="pnote only-fr">Justification du changement d'architecture, tableau MoSCoW et dépassement de 25 % du temps prévu.</p>
+                  <div class="proof-head"><span class="ptype">PDF</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/Bilan_Projet.pdf" target="_blank" rel="noopener">Bilan_Projet.pdf, §1 <span class="only-fr">et</span><span class="only-en">and</span> §4</a> · <a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113#10-p%C3%A9rim%C3%A8tre-de-cette-version" target="_blank" rel="noopener">README §10 «&nbsp;Périmètre de cette version&nbsp;»</a></div>
+                  <p class="pnote only-fr">Justification du changement d'architecture, tableau MoSCoW et dépassement de 25&nbsp;% du temps prévu.</p>
                   <p class="pnote only-en">Rationale for the architecture change, the MoSCoW table and the 25% time overrun.</p>
                 </div>
               </div>
@@ -447,7 +447,7 @@ ufw --force enable</pre>
               <h4 class="only-en">Verifiable evidence</h4>
               <div class="proofs">
                 <div class="proof">
-                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/install.sh#L65-L75" target="_blank" rel="noopener">install.sh, lignes 65-75</a></div>
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/install.sh#L65-L75" target="_blank" rel="noopener">install.sh, <span class="only-fr">lignes</span><span class="only-en">lines</span> 65-75</a></div>
                   <pre class="code-ex"><span class="c"># Mot de passe de la base : imposé (--mdp / carrefour.local.conf), sinon réutilisé, sinon généré.</span>
 mot_de_passe_base() {
   if [[ -z "$DB_PASSWORD" &amp;&amp; -s "$SECRETS/db_password" ]]; then DB_PASSWORD="$(&lt;"$SECRETS/db_password")"; fi
@@ -460,7 +460,7 @@ mot_de_passe_base() {
                   <p class="pnote only-en">The secret is generated on the VM, stored in <code>/etc/carrefour/</code> with mode 600, and reused if the script is rerun: it is never committed.</p>
                 </div>
                 <div class="proof">
-                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/client/outbox.py#L72-L77" target="_blank" rel="noopener">client/outbox.py, lignes 72-77</a></div>
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/client/outbox.py#L72-L77" target="_blank" rel="noopener">client/outbox.py, <span class="only-fr">lignes</span><span class="only-en">lines</span> 72-77</a></div>
                   <pre class="code-ex"><span class="k">def</span> acquitter(self, n: int):
     <span class="s">"""Supprime les événements enregistrés par le serveur (numéros &lt;= n) ; ne garde que les 50 dernières sessions."""</span>
     self.conn.execute(<span class="s">"DELETE FROM attente WHERE n &lt;= ?"</span>, (int(n),))
@@ -470,7 +470,7 @@ mot_de_passe_base() {
                   <p class="pnote only-en">An event only leaves the local queue (SQLite on the client) once the server has acknowledged it, which is what guarantees nothing is lost.</p>
                 </div>
                 <div class="proof">
-                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/server/database.py#L88-L99" target="_blank" rel="noopener">server/database.py, lignes 88-99</a></div>
+                  <div class="proof-head"><span class="ptype">Code</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/c79f91e1779a2b4eb628347ffd2d8c6c1ff94558/server/database.py#L88-L99" target="_blank" rel="noopener">server/database.py, <span class="only-fr">lignes</span><span class="only-en">lines</span> 88-99</a></div>
                   <pre class="code-ex"><span class="k">def</span> _echec(self, exc):
     <span class="s">"""Note une connexion MariaDB impossible : plus de tentative avant RETRY_S secondes (pas de blocage du serveur)."""</span>
     self.conn = None
@@ -491,16 +491,22 @@ OK</pre>
                   <p class="pnote only-en">Automated acceptance: recovery after an outage, server restart, database failure, no secrets in the repository. Needs neither a MariaDB server nor a display.</p>
                 </div>
                 <div class="proof">
+                  <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">Test de panne : serveur arrêté pendant une intervention</span><span class="only-en">Failure test: server stopped mid-run</span></div>
+                  <figure class="shot"><a href="assets/projets/sae302-reprise.png" target="_blank" rel="noopener" title="Agrandir"><img src="assets/projets/sae302-reprise.png" alt="Journal de l'IHM pendant une coupure du serveur" onerror="this.closest('figure').classList.add('missing')"></a><div class="ph">capture à ajouter · assets/projets/sae302-reprise.png</div>
+                    <figcaption class="only-fr">Serveur arrêté juste après la demande de priorité : à 16:55:30, « Réseau : déconnecté » et « les événements sont conservés sur ce poste » ; l'ambulance termine son passage ; à 16:55:39, « Connexion rétablie : envoi de 29 événement(s) conservé(s) pendant la coupure ».</figcaption>
+                    <figcaption class="only-en">Server stopped right after the priority request: at 16:55:30, "Réseau : déconnecté" and events are kept on the client; the ambulance completes its crossing; at 16:55:39, "Connexion rétablie : envoi de 29 événement(s)", the 29 queued events are sent.</figcaption></figure>
+                </div>
+                <div class="proof">
                   <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">Chronologie d'une intervention après une coupure</span><span class="only-en">Emergency timeline after an outage</span></div>
-                  <figure class="shot"><img src="assets/projets/sae302-chronologie.png" alt="Onglet Base de données, chronologie d'une intervention" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-chronologie.png</div>
-                    <figcaption class="only-fr">Onglet « Base de données → ★ Chronologie » après un arrêt du serveur pendant l'intervention : tout est enregistré, aux heures réelles.</figcaption>
-                    <figcaption class="only-en">"Base de données → ★ Chronologie" tab after stopping the server mid-run: everything is stored, with the real timestamps.</figcaption></figure>
+                  <figure class="shot"><a href="assets/projets/sae302-chronologie.png" target="_blank" rel="noopener" title="Agrandir"><img src="assets/projets/sae302-chronologie.png" alt="Onglet Base de données, chronologie d'une intervention" onerror="this.closest('figure').classList.add('missing')"></a><div class="ph">capture à ajouter · assets/projets/sae302-chronologie.png</div>
+                    <figcaption class="only-fr">La même intervention dans l'onglet « Base de données → ★ Chronologie » : les 12 étapes, de 16:55:28 à 16:55:39, sont en base avec leur heure réelle, y compris celles survenues pendant que le serveur était arrêté.</figcaption>
+                    <figcaption class="only-en">The same run in the "Base de données → ★ Chronologie" tab: all 12 steps, from 16:55:28 to 16:55:39, are in the database with their real timestamps, including those that happened while the server was stopped.</figcaption></figure>
                 </div>
                 <div class="proof">
                   <div class="proof-head"><span class="ptype cap">Capture</span><span class="only-fr">L'interface en mode priorité</span><span class="only-en">The interface in priority mode</span></div>
-                  <figure class="shot"><img src="assets/projets/sae302-ihm.png" alt="Interface PyQt6 du carrefour connecté" onerror="this.parentNode.classList.add('missing')"><div class="ph">capture à ajouter · assets/projets/sae302-ihm.png</div>
-                    <figcaption class="only-fr">Véhicule d'urgence au carrefour à feux : feu vert sur sa seule voie, « Serveur connecté » et moteur mariadb affichés.</figcaption>
-                    <figcaption class="only-en">Emergency vehicle at the signal-controlled junction: green on its lane only, "Serveur connecté" and the mariadb engine shown.</figcaption></figure>
+                  <figure class="shot"><a href="assets/projets/sae302-ihm.png" target="_blank" rel="noopener" title="Agrandir"><img src="assets/projets/sae302-ihm.png" alt="Interface PyQt6 du carrefour connecté" onerror="this.closest('figure').classList.add('missing')"></a><div class="ph">capture à ajouter · assets/projets/sae302-ihm.png</div>
+                    <figcaption class="only-fr">L'ambulance traverse le carrefour à feux. Journal : demande V2I transmise au serveur, feu vert uniquement pour sa voie, file avertie en V2V, puis retour au cycle normal. En haut à droite : « Serveur connecté (192.168.56.105:5050) » ; en bas : V2I et mariadb.</figcaption>
+                    <figcaption class="only-en">The ambulance crosses the signal-controlled junction. Log: V2I request sent to the server, green for its lane only, queue warned over V2V, then back to the normal cycle. Top right: "Serveur connecté (192.168.56.105:5050)"; bottom: V2I and mariadb.</figcaption></figure>
                 </div>
                 <div class="proof">
                   <div class="proof-head"><span class="ptype">PDF</span><a href="https://github.com/Nail067/SAE3.02-R3.09-Groupe-A113/blob/main/IAGraphie.pdf" target="_blank" rel="noopener">IAGraphie.pdf</a></div>
